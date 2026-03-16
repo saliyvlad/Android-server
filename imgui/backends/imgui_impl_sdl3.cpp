@@ -77,7 +77,8 @@
 #endif
 
 // SDL
-#include "C:\Users\saliy_03jey6u\Desktop\Androidserver\libs\SDL3\x86_64-w64-mingw32\include\SDL3\SDL.h"
+// #include "C:\Users\saliy_03jey6u\Desktop\2course\Android-server\libs\SDL3\x86_64-w64-mingw32\include\SDL3\SDL.h"
+#include <SDL3/SDL.h>
 #include <stdio.h>              // for snprintf()
 #if defined(__APPLE__)
 #include <TargetConditionals.h>

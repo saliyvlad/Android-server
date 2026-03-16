@@ -1,0 +1,3 @@
+C:/Users/saliy_03jey6u/Desktop/2course/Android-server/build/CMakeFiles/server.dir
+C:/Users/saliy_03jey6u/Desktop/2course/Android-server/build/CMakeFiles/edit_cache.dir
+C:/Users/saliy_03jey6u/Desktop/2course/Android-server/build/CMakeFiles/rebuild_cache.dir
