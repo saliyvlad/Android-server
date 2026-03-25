@@ -58,35 +58,8 @@ build CMakeFiles/server.dir/src/main.cpp.obj: CXX_COMPILER__server_unscanned_Deb
   TARGET_COMPILE_PDB = CMakeFiles\server.dir\
   TARGET_PDB = server.pdb
 
-build CMakeFiles/server.dir/imgui/backends/imgui_impl_opengl3.cpp.obj: CXX_COMPILER__server_unscanned_Debug C$:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui/backends/imgui_impl_opengl3.cpp || cmake_object_order_depends_target_server
-  DEP_FILE = CMakeFiles\server.dir\imgui\backends\imgui_impl_opengl3.cpp.obj.d
-  FLAGS = -g -std=gnu++17
-  INCLUDES = -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/zmq/include -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/SDL3/x86_64-w64-mingw32/include -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui/backends -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/include
-  OBJECT_DIR = CMakeFiles\server.dir
-  OBJECT_FILE_DIR = CMakeFiles\server.dir\imgui\backends
-  TARGET_COMPILE_PDB = CMakeFiles\server.dir\
-  TARGET_PDB = server.pdb
-
-build CMakeFiles/server.dir/imgui/backends/imgui_impl_sdl3.cpp.obj: CXX_COMPILER__server_unscanned_Debug C$:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui/backends/imgui_impl_sdl3.cpp || cmake_object_order_depends_target_server
-  DEP_FILE = CMakeFiles\server.dir\imgui\backends\imgui_impl_sdl3.cpp.obj.d
-  FLAGS = -g -std=gnu++17
-  INCLUDES = -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/zmq/include -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/SDL3/x86_64-w64-mingw32/include -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui/backends -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/include
-  OBJECT_DIR = CMakeFiles\server.dir
-  OBJECT_FILE_DIR = CMakeFiles\server.dir\imgui\backends
-  TARGET_COMPILE_PDB = CMakeFiles\server.dir\
-  TARGET_PDB = server.pdb
-
 build CMakeFiles/server.dir/imgui/imgui.cpp.obj: CXX_COMPILER__server_unscanned_Debug C$:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui/imgui.cpp || cmake_object_order_depends_target_server
   DEP_FILE = CMakeFiles\server.dir\imgui\imgui.cpp.obj.d
-  FLAGS = -g -std=gnu++17
-  INCLUDES = -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/zmq/include -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/SDL3/x86_64-w64-mingw32/include -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui/backends -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/include
-  OBJECT_DIR = CMakeFiles\server.dir
-  OBJECT_FILE_DIR = CMakeFiles\server.dir\imgui
-  TARGET_COMPILE_PDB = CMakeFiles\server.dir\
-  TARGET_PDB = server.pdb
-
-build CMakeFiles/server.dir/imgui/imgui_demo.cpp.obj: CXX_COMPILER__server_unscanned_Debug C$:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui/imgui_demo.cpp || cmake_object_order_depends_target_server
-  DEP_FILE = CMakeFiles\server.dir\imgui\imgui_demo.cpp.obj.d
   FLAGS = -g -std=gnu++17
   INCLUDES = -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/zmq/include -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/SDL3/x86_64-w64-mingw32/include -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui/backends -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/include
   OBJECT_DIR = CMakeFiles\server.dir
@@ -121,6 +94,42 @@ build CMakeFiles/server.dir/imgui/imgui_widgets.cpp.obj: CXX_COMPILER__server_un
   TARGET_COMPILE_PDB = CMakeFiles\server.dir\
   TARGET_PDB = server.pdb
 
+build CMakeFiles/server.dir/imgui/imgui_demo.cpp.obj: CXX_COMPILER__server_unscanned_Debug C$:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui/imgui_demo.cpp || cmake_object_order_depends_target_server
+  DEP_FILE = CMakeFiles\server.dir\imgui\imgui_demo.cpp.obj.d
+  FLAGS = -g -std=gnu++17
+  INCLUDES = -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/zmq/include -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/SDL3/x86_64-w64-mingw32/include -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui/backends -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/include
+  OBJECT_DIR = CMakeFiles\server.dir
+  OBJECT_FILE_DIR = CMakeFiles\server.dir\imgui
+  TARGET_COMPILE_PDB = CMakeFiles\server.dir\
+  TARGET_PDB = server.pdb
+
+build CMakeFiles/server.dir/imgui/backends/imgui_impl_sdl3.cpp.obj: CXX_COMPILER__server_unscanned_Debug C$:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui/backends/imgui_impl_sdl3.cpp || cmake_object_order_depends_target_server
+  DEP_FILE = CMakeFiles\server.dir\imgui\backends\imgui_impl_sdl3.cpp.obj.d
+  FLAGS = -g -std=gnu++17
+  INCLUDES = -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/zmq/include -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/SDL3/x86_64-w64-mingw32/include -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui/backends -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/include
+  OBJECT_DIR = CMakeFiles\server.dir
+  OBJECT_FILE_DIR = CMakeFiles\server.dir\imgui\backends
+  TARGET_COMPILE_PDB = CMakeFiles\server.dir\
+  TARGET_PDB = server.pdb
+
+build CMakeFiles/server.dir/imgui/backends/imgui_impl_opengl3.cpp.obj: CXX_COMPILER__server_unscanned_Debug C$:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui/backends/imgui_impl_opengl3.cpp || cmake_object_order_depends_target_server
+  DEP_FILE = CMakeFiles\server.dir\imgui\backends\imgui_impl_opengl3.cpp.obj.d
+  FLAGS = -g -std=gnu++17
+  INCLUDES = -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/zmq/include -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/SDL3/x86_64-w64-mingw32/include -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui/backends -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/include
+  OBJECT_DIR = CMakeFiles\server.dir
+  OBJECT_FILE_DIR = CMakeFiles\server.dir\imgui\backends
+  TARGET_COMPILE_PDB = CMakeFiles\server.dir\
+  TARGET_PDB = server.pdb
+
+build CMakeFiles/server.dir/imgui/implot.cpp.obj: CXX_COMPILER__server_unscanned_Debug C$:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui/implot.cpp || cmake_object_order_depends_target_server
+  DEP_FILE = CMakeFiles\server.dir\imgui\implot.cpp.obj.d
+  FLAGS = -g -std=gnu++17
+  INCLUDES = -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/zmq/include -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/SDL3/x86_64-w64-mingw32/include -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/imgui/backends -IC:/Users/saliy_03jey6u/Desktop/2course/Android-server/include
+  OBJECT_DIR = CMakeFiles\server.dir
+  OBJECT_FILE_DIR = CMakeFiles\server.dir\imgui
+  TARGET_COMPILE_PDB = CMakeFiles\server.dir\
+  TARGET_PDB = server.pdb
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target server
@@ -129,7 +138,7 @@ build CMakeFiles/server.dir/imgui/imgui_widgets.cpp.obj: CXX_COMPILER__server_un
 #############################################
 # Link the executable server.exe
 
-build server.exe: CXX_EXECUTABLE_LINKER__server_Debug CMakeFiles/server.dir/src/main.cpp.obj CMakeFiles/server.dir/imgui/backends/imgui_impl_opengl3.cpp.obj CMakeFiles/server.dir/imgui/backends/imgui_impl_sdl3.cpp.obj CMakeFiles/server.dir/imgui/imgui.cpp.obj CMakeFiles/server.dir/imgui/imgui_demo.cpp.obj CMakeFiles/server.dir/imgui/imgui_draw.cpp.obj CMakeFiles/server.dir/imgui/imgui_tables.cpp.obj CMakeFiles/server.dir/imgui/imgui_widgets.cpp.obj | C$:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/zmq/lib/libzmq.a C$:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/SDL3/x86_64-w64-mingw32/lib/libSDL3.dll.a
+build server.exe: CXX_EXECUTABLE_LINKER__server_Debug CMakeFiles/server.dir/src/main.cpp.obj CMakeFiles/server.dir/imgui/imgui.cpp.obj CMakeFiles/server.dir/imgui/imgui_draw.cpp.obj CMakeFiles/server.dir/imgui/imgui_tables.cpp.obj CMakeFiles/server.dir/imgui/imgui_widgets.cpp.obj CMakeFiles/server.dir/imgui/imgui_demo.cpp.obj CMakeFiles/server.dir/imgui/backends/imgui_impl_sdl3.cpp.obj CMakeFiles/server.dir/imgui/backends/imgui_impl_opengl3.cpp.obj CMakeFiles/server.dir/imgui/implot.cpp.obj | C$:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/zmq/lib/libzmq.a C$:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/SDL3/x86_64-w64-mingw32/lib/libSDL3.dll.a
   FLAGS = -g
   LINK_LIBRARIES = C:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/zmq/lib/libzmq.a  C:/Users/saliy_03jey6u/Desktop/2course/Android-server/libs/SDL3/x86_64-w64-mingw32/lib/libSDL3.dll.a  -lopengl32  -lmingw32  -lgdi32  -limm32  -lole32  -loleaut32  -lversion  -luuid  -lwinmm  -lsetupapi  -lws2_32  -liphlpapi  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\server.dir

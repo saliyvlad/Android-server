@@ -1,17 +1,10 @@
 # ninja log v6
-18	1378	7952683160065266	CMakeFiles/server.dir/imgui/backends/imgui_impl_opengl3.cpp.obj	67506c013a8bb9e8
-105	2297	7952683160930695	CMakeFiles/server.dir/imgui/imgui_demo.cpp.obj	4f88ad2ef443c2ce
-165	2423	7952683161538192	CMakeFiles/server.dir/imgui/imgui_tables.cpp.obj	72a643b68aae3d1a
-134	3519	7952683161223141	CMakeFiles/server.dir/imgui/imgui_draw.cpp.obj	d4892745b19787ec
-76	4952	7952683160640814	CMakeFiles/server.dir/imgui/imgui.cpp.obj	6ee2c64bb3a2455c
-194	3837	7952683161825966	CMakeFiles/server.dir/imgui/imgui_widgets.cpp.obj	2ed49d09ddf9949
-2	6374	7952683159902675	CMakeFiles/server.dir/src/main.cpp.obj	b4875420ce31a37d
-21	1336	7952683870400945	CMakeFiles/server.dir/imgui/backends/imgui_impl_opengl3.cpp.obj	67506c013a8bb9e8
-48	1396	7952683870664452	CMakeFiles/server.dir/imgui/backends/imgui_impl_sdl3.cpp.obj	1741400d186d1098
-148	2067	7952683871659356	CMakeFiles/server.dir/imgui/imgui_tables.cpp.obj	72a643b68aae3d1a
-95	2078	7952683871135012	CMakeFiles/server.dir/imgui/imgui_demo.cpp.obj	4f88ad2ef443c2ce
-121	3109	7952683871386639	CMakeFiles/server.dir/imgui/imgui_draw.cpp.obj	d4892745b19787ec
-175	3307	7952683871931086	CMakeFiles/server.dir/imgui/imgui_widgets.cpp.obj	2ed49d09ddf9949
-57	4089	7952683870757733	CMakeFiles/server.dir/imgui/imgui.cpp.obj	6ee2c64bb3a2455c
-7	5120	7952683870256177	CMakeFiles/server.dir/src/main.cpp.obj	b4875420ce31a37d
-5120	5533	7952683921386523	server.exe	5143a931eb6f38d
+104	2031	7959493830907299	CMakeFiles/server.dir/imgui/backends/imgui_impl_opengl3.cpp.obj	67506c013a8bb9e8
+82	2313	7959493830683063	CMakeFiles/server.dir/imgui/backends/imgui_impl_sdl3.cpp.obj	1741400d186d1098
+36	3444	7959493830221227	CMakeFiles/server.dir/imgui/imgui_tables.cpp.obj	72a643b68aae3d1a
+59	3741	7959493830462850	CMakeFiles/server.dir/imgui/imgui_demo.cpp.obj	4f88ad2ef443c2ce
+130	5108	7959493831163978	CMakeFiles/server.dir/imgui/implot.cpp.obj	bc2ad297d759b41d
+25	5495	7959493830115447	CMakeFiles/server.dir/imgui/imgui_draw.cpp.obj	d4892745b19787ec
+47	5863	7959493830337139	CMakeFiles/server.dir/imgui/imgui_widgets.cpp.obj	2ed49d09ddf9949
+13	6961	7959493830000877	CMakeFiles/server.dir/imgui/imgui.cpp.obj	6ee2c64bb3a2455c
+2	8242	7959493829894225	CMakeFiles/server.dir/src/main.cpp.obj	b4875420ce31a37d
